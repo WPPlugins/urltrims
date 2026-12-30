@@ -1,0 +1,17 @@
+@media(min-width:783px){.wp-list-table .column-urltrims_short{width:16%}}
+.urltrims-inline [hidden],#urltrims-post-dialog [hidden]{display:none!important}
+.urltrims-inline input{width:100%;margin:0 0 6px;font-size:12px}
+.urltrims-inline small{display:block;line-height:1.5;color:#08644f}
+.urltrims-inline .ut-stale{color:#95500e;margin-bottom:6px}
+.urltrims-inline .button{margin:0 2px 4px 0;white-space:normal;height:auto}
+.urltrims-inline .ut-make,.urltrims-inline .ut-copy,#urltrims-post-dialog .button-primary{background:#08644f;border-color:#08644f;color:white;border-radius:6px}
+.urltrims-inline .ut-make:hover,.urltrims-inline .ut-copy:hover,#urltrims-post-dialog .button-primary:hover{background:#064636;color:white}
+#urltrims-post-dialog{width:min(410px,85vw);box-sizing:border-box;padding:24px;border:none;border-radius:15px;color:#193b36;box-shadow:0 18px 80px #102c2840}
+#urltrims-post-dialog::backdrop{background:#06272199}
+#urltrims-post-dialog h2{margin:0;font-size:21px;color:#08644f}
+#urltrims-post-dialog .ut-dismiss{float:right}
+#urltrims-post-dialog .ut-target{padding:12px;background:#edf6f3;overflow-wrap:anywhere;border-radius:7px}
+#urltrims-post-dialog input{display:block;width:100%;margin-top:6px;padding:5px 9px}
+#urltrims-post-dialog .ut-image{text-align:center}
+#urltrims-post-dialog img{width:85%;display:block;margin:auto;image-rendering:pixelated}
+#urltrims-post-dialog [role=status]:empty{display:none}

@@ -1,0 +1,113 @@
+#ut-studio{--ink:#142e32;--green:#006d59;--line:#dde5e5;max-width:1100px;margin:24px auto 60px;padding:0 24px;color:var(--ink);font:14px/1.5 system-ui,sans-serif}
+#ut-studio [hidden]{display:none!important}
+#ut-studio *{box-sizing:border-box}
+#ut-studio :is(header,nav,article,nav form,h1,button){display:flex;align-items:center;gap:10px}
+#ut-studio header,#ut-studio nav{justify-content:space-between;flex-wrap:wrap}
+#ut-studio h1{font-size:23px;font-weight:750;letter-spacing:-.8px;padding:0;color:var(--ink)}
+#ut-studio h1 span{color:white;background:var(--green);width:36px;height:36px;border-radius:11px;padding:7px;font-size:22px}
+#ut-studio button{border:1px solid var(--line);background:white;border-radius:8px;color:var(--ink);padding:9px 14px;cursor:pointer;font-weight:600;justify-content:center}
+#ut-studio button:hover{background:#e6f6ef;color:var(--green)}
+#ut-studio button:disabled{opacity:.55}
+#ut-studio :is(section,dialog){border-radius:16px;background:white;border:1px solid var(--line);box-shadow:0 4px 14px #002a2810}
+#ut-studio #ut-prefs{margin-top:16px;padding:18px}
+#ut-studio input:not([type=checkbox]){min-width:0;display:block;border-radius:8px;border:1px solid #cedada;padding:6px 12px;background:white;color:var(--ink)}
+#ut-studio .ut-main{background:#aaf4bd;border:0;font-size:15px;color:#123929;height:44px;padding:0 21px}
+#ut-studio .ut-main:hover{background:#d2ffdd}
+#ut-status:not(:empty){margin:14px 0;font-weight:600;color:#175649}
+#ut-studio #ut-out{background:#e6f9eb;border-radius:12px;margin-top:12px}
+#ut-out input{flex:1}
+#ut-studio .ut-library{margin-top:22px;overflow:hidden}
+#ut-studio nav{padding:17px 22px;gap:18px}
+#ut-studio nav a{font-weight:650;text-decoration:none;color:#526669;padding:8px 0}
+#ut-studio nav [aria-current]{color:var(--green);border-bottom:3px solid}
+#ut-studio nav form{margin-left:auto;max-width:100%}
+#ut-studio nav input{width:190px}
+#ut-studio article{padding:17px 22px;border-top:1px solid var(--line);flex-wrap:wrap}
+#ut-studio article:hover{background:#f8fbfa}
+#ut-studio .ut-info{flex:1;min-width:150px}
+#ut-studio .ut-info>*{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ut-studio small{color:#587073;font-size:12px;margin-top:3px}
+#ut-studio .ut-alert{color:#96521a}
+#ut-studio [data-copy],#ut-studio [data-use]{color:var(--green);background:#effaf6;overflow-wrap:anywhere;max-width:100%}
+#ut-studio .ut-library>p,#ut-studio footer{padding:18px 22px}
+#ut-studio footer>*{margin-right:12px}
+#ut-studio dialog{width:min(350px,90vw);padding:24px;text-align:center;overflow-wrap:anywhere}
+#ut-studio dialog::backdrop{background:#092a2ba6}
+#ut-studio dialog img{width:100%;image-rendering:pixelated}
+#ut-close{margin-left:auto}
+
+#ut-studio{max-width:1080px;margin-top:32px}
+#ut-studio .ut-main{background:#006d59;color:#fff;padding:12px 21px;border:0}
+#ut-studio .ut-main:hover{background:#005245}
+#ut-studio .ut-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:24px 0 12px}
+#ut-studio .ut-heading h2{margin:0;font-size:20px}
+#ut-studio a{color:#006651}
+#ut-studio a.ut-manage{font-size:13px}
+#ut-studio .ut-empty,#ut-studio #uta-summary{padding:24px}
+#ut-studio #ut-drawer{position:fixed;inset:0 0 0 auto;margin:0;height:100%;height:100dvh;max-height:none;width:min(460px,100vw);max-width:100vw;padding:34px 30px;text-align:left;border:0;border-radius:18px 0 0 18px;overflow:auto;color:#123331}
+#ut-studio #ut-dismiss{float:right;padding:6px 12px}
+#ut-studio #ut-heading{font-size:23px;line-height:1.3;margin:0 0 28px;padding:0 70px 0 0;color:#143632}
+#ut-studio #ut-form{clear:both;display:flex;flex-direction:column;gap:20px}
+#ut-studio #ut-form label{font-weight:600}
+#ut-studio #ut-form .ut-consent{font-size:13px;font-weight:400;line-height:1.8}
+#ut-studio #ut-form input:not([type=checkbox]),#ut-studio #ut-out input{width:100%;margin-top:8px;min-height:46px;border:1px solid #9eb9b5;border-radius:9px;padding:6px 11px;font-size:15px}
+#ut-studio summary{cursor:pointer;color:#006954;font-weight:600}
+#ut-studio details label{display:block;margin-top:14px;font-size:12px}
+#ut-studio .ut-preview{background:#edf8f5;border-radius:12px;padding:16px;color:#466460;font-size:13px}
+#ut-studio .ut-preview strong{display:block;font-size:17px;color:#005c4b;margin-top:6px}
+#ut-studio #ut-form p{margin:0;color:#466460}
+#ut-studio .ut-more{margin-top:28px;border-top:1px solid #dfebe8;padding-top:18px}
+#ut-studio #ut-out{padding:18px;gap:10px}
+#ut-studio #ut-out input{flex:1 0 100%;margin:0}
+#ut-studio #ut-out [data-copy]{background:#006d59;color:white}
+#ut-studio #ut-notice:not(:empty){position:fixed;bottom:24px;right:24px;background:#103e39;color:white;border-radius:10px;padding:14px 18px;z-index:9999}
+#ut-studio :is(button,a,summary):focus-visible{outline:3px solid #14866d;outline-offset:3px}
+@media(max-width:850px){#ut-studio{padding:0 8px}#ut-studio .ut-info{flex-basis:100%}#ut-studio nav form{margin:0;max-width:100%}#ut-studio nav input[type=search]{min-width:0;width:100%}#ut-studio #ut-drawer{padding:24px 18px}#ut-studio .ut-library nav{flex-wrap:wrap}#ut-studio article{padding:16px}#ut-studio h1{font-size:20px}}
+
+#ut-studio .utr-connect{background:#fff;padding:20px;border:1px solid var(--line);border-radius:14px}
+#ut-studio .utr-connect h3{margin-top:0}
+#ut-studio .utr-modal{position:fixed;inset:0 0 0 auto;margin:0;max-width:100vw;width:min(610px,100vw);height:100dvh;max-height:none;text-align:left;border-radius:18px 0 0 18px;overflow:auto}
+#ut-studio .utr-modal>button{float:right}
+#ut-studio .utr-modal h2{margin:8px 0 28px;color:#005f4c}
+#ut-studio .utr-modal form{clear:both;display:grid;gap:16px}
+#ut-studio .utr-modal input{min-width:0;width:100%;margin:0;min-height:40px}
+#ut-studio .utr-modal label>input{margin-top:6px}
+#ut-studio .utr-modal details{border:1px solid var(--line);padding:15px;border-radius:12px}
+#ut-studio .utr-row{display:flex;align-items:center;gap:5px;margin:9px 0}
+#ut-studio .utr-row input[type=text]{width:50px;text-transform:uppercase}
+#ut-studio .utr-row input[type=number]{width:70px}
+#ut-studio .utr-row input[type=url]{flex:1}
+#ut-studio .utr-row button{padding:6px;font-size:12px}
+#ut-studio .utr-modal [role=status]:not(:empty){background:#ecf7f4;padding:12px;font-weight:600}
+@media(max-width:540px){#ut-studio .utr-row{flex-wrap:wrap}#ut-studio .utr-row input[type=url]{order:-1;flex:1 0 100%}}
+#ut-studio .ut-overview{padding:16px 22px;margin-bottom:18px}
+#ut-studio .ut-overview .uta-cards{margin:0 0 16px;grid-template-columns:repeat(4,1fr)}
+#ut-studio .ut-overview .uta-chart{height:92px;margin:12px 0 6px}
+#ut-studio .ut-overview small{color:#486865}
+#ut-studio .ut-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 20px 0}
+#ut-studio .ut-tools button:last-child{margin-left:auto}
+#ut-studio .ut-library article button{font-size:12px;padding:8px 10px}
+#ut-studio button.ut-remove{color:#a42b36;border-color:#f0cfd0}
+#ut-studio button.ut-remove:hover{background:#fff3f4}
+#ut-studio .ut-mark{margin:0}
+#ut-studio #ut-drawer{width:min(580px,100vw);overflow:auto}
+#ut-studio .ut-extra details{border:1px solid #d8e6e3;border-radius:12px;margin:8px 0;padding:12px 14px}
+#ut-studio .ut-extra summary{color:#006854;font-weight:650;cursor:pointer}
+#ut-studio .ut-extra label{display:block;margin-top:12px}
+#ut-studio .ut-extra p{overflow-wrap:anywhere;font-size:13px;padding:8px 0}
+#ut-studio #ut-form .utr-row input[type=number]{width:72px}
+#ut-studio #ut-form .utr-row input[type=text]{width:52px}
+#ut-studio #ut-form .utr-row input[type=url]{min-width:0}
+#ut-studio #ut-form .utr-row input{margin:0}
+#ut-studio .ut-library nav{flex-wrap:wrap}
+#ut-studio .ut-library nav form{max-width:100%}
+@media(max-width:700px){#ut-studio .ut-overview .uta-cards{grid-template-columns:1fr 1fr}#ut-studio .ut-overview{padding:12px}#ut-studio .ut-library nav form{flex-wrap:wrap}}
+
+#ut-studio .ut-tools [hidden]{display:none!important}
+#ut-studio .ut-library article:has(.ut-mark:checked){background:#eef6ff;box-shadow:inset 4px 0 #2563eb}
+#ut-studio #ut-drawer{overscroll-behavior:contain;scroll-padding-block:18px}
+#ut-studio .ut-extra summary{line-height:1.5;cursor:pointer;padding:10px 0}
+#ut-studio .ut-extra details[open]>summary{color:#1658ac}
+#ut-studio .ut-extra p{overflow-wrap:anywhere}
+#ut-studio #ut-form button[type=submit]{width:100%;min-height:44px}
+@media(max-width:600px){#ut-studio #ut-drawer{padding:20px 16px}#ut-studio .ut-tools{display:flex;flex-wrap:wrap;gap:8px}#ut-studio .ut-extra input{max-width:100%}}
